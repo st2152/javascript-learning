@@ -82,7 +82,7 @@ const yearsUntilRetirement = function (birthYear, firstName) {
 
 console.log(yearsUntilRetirement(1970, 'srinivas'));
 console.log(yearsUntilRetirement(1950, 'srini'));
-*/
+
 
 const calcAverage = (score1, score2, score3) => (score1 + score2 + score3) / 3;
 
@@ -106,3 +106,12 @@ function checkWinner(avgDolphins, avgKoalas) {
 }
 
 checkWinner(scoreDolphins, scoreKoalas);
+*/
+const friends = ['Michael', 'Steven', 'Srini'];
+console.log(friends);
+console.log(friends.length);
+console.log(friends[2]);
+
+const years = new Array(1990, 1995, 1996, 1999, 2021);
+
+console.log(years[4]);
