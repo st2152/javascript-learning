@@ -115,3 +115,55 @@ console.log(friends[2]);
 const years = new Array(1990, 1995, 1996, 1999, 2021);
 
 console.log(years[4]);
+
+const lastName = 'tadaka';
+const srinivas = [lastName, 'srini', 2035 - 1992, 'qe', friends];
+console.log(srinivas);
+console.log(srinivas.length);
+
+//adds to the last element in the ARRAY
+friends.push('srilatha');
+//adds as first element in the array
+friends.unshift('Ram');
+console.log(friends);
+
+//removes last element in the array
+friends.pop();
+console.log(friends);
+
+// const calcTip = (billValue) =>
+//   billValue >= 50 && billValue <= 300 ? billValue * 0.15 : billValue * 0.2;
+
+// console.log(100);
+
+// const bills = [125, 555, 44];
+
+// const tips = [calcTip(bills[0]), calcTip(bills[1]), calcTip(bills[2])];
+
+// const totals = [bills[0] + tips[0], bills[1] + tips[1], bills[2] + tips[2]];
+
+// console.log(bills);
+// console.log(tips);
+// console.log(totals);
+
+const calcTip = (billValue) =>
+  billValue >= 50 && billValue <= 300 ? billValue * 0.15 : billValue * 0.2;
+const bills = [125, 555, 44];
+const tips = [];
+const totals = [];
+
+// for (let i = 0; i < bills.length; i++) {
+//   const tip = calcTip(bills[i]);
+//   tips.push(tip);
+//   totals.push(bills[i] + tip);
+// }
+
+for (const bill of bills) {
+  const tip = calcTip(bill);
+  tips.push(tip);
+  totals.push(bill + tip);
+}
+
+console.log(bills);
+console.log(tips);
+console.log(totals);
