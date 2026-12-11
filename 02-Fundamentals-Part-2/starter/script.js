@@ -106,7 +106,7 @@ function checkWinner(avgDolphins, avgKoalas) {
 }
 
 checkWinner(scoreDolphins, scoreKoalas);
-*/
+
 const friends = ['Michael', 'Steven', 'Srini'];
 console.log(friends);
 console.log(friends.length);
@@ -145,7 +145,7 @@ console.log(friends);
 // console.log(bills);
 // console.log(tips);
 // console.log(totals);
-
+//---------------------------
 const calcTip = (billValue) =>
   billValue >= 50 && billValue <= 300 ? billValue * 0.15 : billValue * 0.2;
 const bills = [125, 555, 44];
@@ -167,3 +167,34 @@ for (const bill of bills) {
 console.log(bills);
 console.log(tips);
 console.log(totals);
+//------------------------
+*/
+
+const sriniArray = [
+  'srini',
+  'tadakamalla',
+  'quality Engineer',
+  2037 - 1991,
+  ['Michael', 'Peter', 'steven'],
+];
+
+const srini = {
+  firstName: 'Srinivas',
+  lastName: 'Tadakamalla',
+  age: 2037 - 1991,
+  friends: ['Michael', 'Peter', 'steven'],
+};
+
+console.log(srini);
+console.log(srini.lastName);
+
+const intrestedIn = prompt(
+  'what do you want to know about srini? Choose between firstName,lastName,age,job, and friends',
+);
+if (srini[intrestedIn]) {
+  console.log(srini[intrestedIn]);
+} else {
+  console.log(
+    'worng request! choose between firstName,lastName,age,job, and friends ',
+  );
+}
