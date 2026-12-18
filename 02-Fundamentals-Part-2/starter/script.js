@@ -181,20 +181,63 @@ const sriniArray = [
 const srini = {
   firstName: 'Srinivas',
   lastName: 'Tadakamalla',
-  age: 2037 - 1991,
+  birthYeah: 1991,
   friends: ['Michael', 'Peter', 'steven'],
+  hasDriversLicense: false,
+  getSummary: function () {
+    return `${srini.firstName} is a ${this.calcAge()}-year old teacher, and he has ${this.hasDriversLicense ? 'a' : 'no'} driver's license`;
+  },
+  calcAge: function () {
+    this.age = 2037 - this.birthYeah;
+    return this.age;
+  },
 };
 
-console.log(srini);
-console.log(srini.lastName);
+console.log(srini.calcAge());
+console.log(srini.getSummary());
 
-const intrestedIn = prompt(
-  'what do you want to know about srini? Choose between firstName,lastName,age,job, and friends',
-);
-if (srini[intrestedIn]) {
-  console.log(srini[intrestedIn]);
-} else {
-  console.log(
-    'worng request! choose between firstName,lastName,age,job, and friends ',
-  );
+// console.log(
+//   `${srini.firstName} has ${srini.friends.length}, and his best friend is called ${srini.friends[0]}`,
+// );
+// console.log(
+//   `${srini.firstName} is a ${age}-year old teacher, and he has a driver's license`,
+// );
+// const intrestedIn = prompt(
+//   'what do you want to know about srini? Choose between firstName,lastName,age,job, and friends',
+// );
+// if (srini[intrestedIn]) {
+//   console.log(srini[intrestedIn]);
+// } else {
+//   console.log(
+//     'worng request! choose between firstName,lastName,age,job, and friends ',
+//   );
+// }
+
+// for (let rep = 1; rep <= 10; rep++) {
+//   console.log(`Lifting weights repetations ${rep} 🏋🏻‍♀️`);
+// }
+
+// const sriniArray1 = [
+//   'srini',
+//   'tadakamalla',
+//   'quality Engineer',
+//   2037 - 1991,
+//   ['Michael', 'Peter', 'steven'],
+// ];
+
+// for (let i = 0; i < sriniArray1.length; i++) {
+//   console.log(sriniArray1[i]);
+// }
+
+const years = [1991, 2007, 1969, 2020];
+const ages = [];
+for (let i = 0; i < years.length; i++) {
+  ages.push(2036 - years[i]);
+}
+console.log(ages);
+
+console.log('*********writing only strings in to the ARRAY******');
+
+for (let i = 0; i < years.length; i++) {
+  if (typeof )
 }
